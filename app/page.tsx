@@ -43,7 +43,7 @@ export default function Home() {
 						<h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight">
 							{portfolioData.name}
 						</h1>
-						<p className="mt-4 text-2xl sm:text-3xl text-blue-400 font-medium">
+						<p className="mt-4 text-2xl sm:text-3xl text-sky-400 font-medium">
 							{portfolioData.headline}
 						</p>
 						<p className="mt-6 max-w-2xl mx-auto text-lg text-gray-300">
@@ -84,7 +84,7 @@ export default function Home() {
 							{portfolioData.skills.map((skill) => (
 								<span
 									key={skill}
-									className="bg-gray-800 text-blue-300 px-4 py-2 rounded-full text-sm font-medium"
+									className="bg-zinc-800 text-violet-400 px-4 py-2 rounded-full text-sm font-medium"
 								>
 									{skill}
 								</span>
